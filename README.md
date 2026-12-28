@@ -19,7 +19,7 @@
 >
 > I'm working towards my first IT Support role, and these projects are how I'm getting hands-on experience before I get there.   
 >  
->These aren't expert-level builds. They're practice labs that show what I can do, and how I document my work so someone else could easily follow it shows ability and handle real systems.
+>These aren't expert-level builds. They're practice labs that show what I can do, and how I document my work so someone else could easily follow it and shows ability handle real systems.
 
 ---
 
