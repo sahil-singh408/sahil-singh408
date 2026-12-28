@@ -37,7 +37,7 @@
 
 ---
 
-## 04 · Certifications
+ Certifications
 
 **Earned**
 
