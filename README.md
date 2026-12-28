@@ -37,7 +37,7 @@
 
 ---
 <h2>Certifications:</h2>
----
+
 
 **Earned**
 
