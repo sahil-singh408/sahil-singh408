@@ -1,4 +1,19 @@
-<h1>Hi, I'm Josh, an <a href="https://linkedin.com/in/Josh">IT Professional</a>☺</h1>
+<h1 align="center">Sahil Shivam Singh</h1>
+
+<p align="center">
+  <em></em>
+</p>
+<p align="center">
+<em>IT Professional</em>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/sahil-singh-161835359/">
+    <img src="https://img.shields.io/badge/LinkedIn-evan--yearwood-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+---
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
