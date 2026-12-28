@@ -29,10 +29,7 @@
   - [osTicket: Prerequisites and Installation](https://github.com/sahil-singh408/osticket-prereqs)
   - [osTicket: Post-Installation Configuration](https://github.com/sahil-singh408/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/joshmadakorcc/ticket-lifecycle)
-- <b>Microsoft Azure</b>
-  - [Configuring On-premises Active Directory within Azure VMs](https://github.com/sahil-singh408/configure-ad)
-  - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/sahil-singh408/azure-network-protocols)
-  - [Basic DNS Configuration & Testing](https://github.com/sahil-singh408/dns-config)
+
 
 
 ---
