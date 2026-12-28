@@ -52,5 +52,5 @@
 ---
 
 <p align="center">
-  <a href="https://linkedin.com/in/evan-yearwood/">Connect on LinkedIn</a>
+  <a href="https://www.linkedin.com/in/sahil-singh-161835359/">Connect on LinkedIn</a>
 </p>
