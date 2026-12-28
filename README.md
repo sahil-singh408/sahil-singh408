@@ -13,6 +13,7 @@
   </a>
 </p>
 
+---
 
 > **Portfolio Note**
 >
@@ -21,7 +22,6 @@
 >These aren't expert-level builds. They're practice labs that show what I can do, and how I document my work so someone else could easily follow it shows ability and handle real systems.
 
 ---
-
 
 <h2>👨‍💻 Information Technology Projects:</h2>
 
