@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sahil-singh-161835359/">
-    <img src="https://img.shields.io/badge/LinkedIn-evan--yearwood-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+    <img src="https://img.shields.io/badge/LinkedIn-Sahil--Singh-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
 </p>
 
